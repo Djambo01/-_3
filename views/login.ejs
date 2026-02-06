@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head><title>Вход</title></head>
+<body>
+<h1>Вход</h1>
+<form method="POST">
+<input type="hidden" name="_csrf" value="<%= csrfToken %>">
+<input name="username" placeholder="Логин" required>
+<input name="password" type="password" placeholder="Пароль" required>
+<button type="submit">Войти</button>
+</form>
+<a href="/register">Регистрация</a>
+</body>
+</html>
